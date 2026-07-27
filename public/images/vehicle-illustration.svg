@@ -1,0 +1,79 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="1480" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="panel" x1="220" y1="190" x2="620" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="carBody" x1="220" y1="320" x2="1260" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="glass" x1="420" y1="280" x2="1030" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.16" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+      <feOffset dy="24" />
+      <feGaussianBlur stdDeviation="36" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0" />
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2_3" />
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2_3" result="shape" />
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" rx="54" fill="url(#bg)" />
+  <circle cx="1320" cy="180" r="220" fill="#2563EB" opacity="0.18" />
+  <circle cx="270" cy="170" r="150" fill="#7C3AED" opacity="0.16" />
+  <circle cx="1330" cy="700" r="160" fill="#38BDF8" opacity="0.12" />
+
+  <g filter="url(#shadow)">
+    <rect x="220" y="180" width="1160" height="540" rx="36" fill="#020617" stroke="#FFFFFF" stroke-opacity="0.12" />
+    <rect x="250" y="212" width="620" height="200" rx="24" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.08" />
+    <rect x="900" y="212" width="450" height="200" rx="24" fill="#0B1220" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+    <rect x="280" y="248" width="120" height="24" rx="12" fill="#38BDF8" opacity="0.95" />
+    <rect x="420" y="248" width="140" height="24" rx="12" fill="#FFFFFF" opacity="0.12" />
+    <rect x="580" y="248" width="100" height="24" rx="12" fill="#FFFFFF" opacity="0.12" />
+
+    <rect x="280" y="292" width="160" height="18" rx="9" fill="#E2E8F0" opacity="0.7" />
+    <rect x="280" y="322" width="220" height="18" rx="9" fill="#94A3B8" opacity="0.65" />
+    <rect x="280" y="352" width="180" height="18" rx="9" fill="#94A3B8" opacity="0.65" />
+
+    <rect x="930" y="248" width="170" height="18" rx="9" fill="#E2E8F0" opacity="0.72" />
+    <rect x="930" y="278" width="140" height="16" rx="8" fill="#38BDF8" opacity="0.9" />
+    <rect x="930" y="310" width="220" height="14" rx="7" fill="#CBD5E1" opacity="0.5" />
+    <rect x="930" y="336" width="180" height="14" rx="7" fill="#CBD5E1" opacity="0.45" />
+
+    <path d="M290 640C338 572 420 534 500 534H1010C1104 534 1184 580 1234 650L1324 780H248L290 640Z" fill="#020617" opacity="0.8" />
+    <path d="M332 640C368 588 430 554 500 554H1000C1072 554 1136 586 1170 640L1228 756H286L332 640Z" fill="#111827" />
+    <path d="M360 640H1180C1242 640 1290 688 1290 750V780H250V750C250 688 298 640 360 640Z" fill="url(#carBody)" />
+    <path d="M398 640C398 590 438 550 488 550H1030C1080 550 1120 590 1120 640V700H398V640Z" fill="#0F172A" />
+    <path d="M430 550H1090C1150 550 1200 600 1200 660V700H430V550Z" fill="url(#glass)" />
+    <path d="M430 550C430 524 452 500 478 500H1042C1068 500 1090 524 1090 550" stroke="#FFFFFF" stroke-width="6" stroke-opacity="0.38" />
+
+    <rect x="462" y="686" width="152" height="24" rx="12" fill="#FFFFFF" opacity="0.12" />
+    <rect x="930" y="686" width="170" height="24" rx="12" fill="#FFFFFF" opacity="0.12" />
+
+    <circle cx="470" cy="742" r="74" fill="#020617" />
+    <circle cx="470" cy="742" r="40" fill="#7DD3FC" />
+    <circle cx="1088" cy="742" r="74" fill="#020617" />
+    <circle cx="1088" cy="742" r="40" fill="#7DD3FC" />
+
+    <path d="M1260 690H1370" stroke="#60A5FA" stroke-width="12" stroke-linecap="round" opacity="0.8" />
+    <path d="M240 690H340" stroke="#60A5FA" stroke-width="12" stroke-linecap="round" opacity="0.8" />
+    <path d="M1324 664L1440 664" stroke="#38BDF8" stroke-width="16" stroke-linecap="round" opacity="0.24" />
+    <path d="M180 664L300 664" stroke="#8B5CF6" stroke-width="16" stroke-linecap="round" opacity="0.24" />
+    <path d="M540 455C578 438 632 438 670 455" stroke="#FFFFFF" stroke-width="6" stroke-opacity="0.8" />
+    <path d="M760 455C798 438 852 438 890 455" stroke="#FFFFFF" stroke-width="6" stroke-opacity="0.8" />
+    <path d="M510 520H862" stroke="#E0F2FE" stroke-width="10" stroke-linecap="round" opacity="0.6" />
+    <path d="M510 608H584" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.5" />
+    <path d="M882 608H956" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.5" />
+  </g>
+</svg>
