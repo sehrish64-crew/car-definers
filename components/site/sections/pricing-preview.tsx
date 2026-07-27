@@ -6,16 +6,6 @@ import { Check, ChevronRight } from 'lucide-react';
 import { SectionHeading } from '@/components/site/section-heading';
 import { siteConfig } from '@/lib/site-config';
 
-const included = [
-  'Instant Processing',
-  'Digital PDF',
-  'VIN & Plate Lookup',
-  'Secure Checkout',
-  'Email Delivery',
-  'UK Vehicle Data',
-  'Fast Support',
-];
-
 export function PricingPreview() {
   return (
     <section className="relative py-20 sm:py-28">
@@ -49,7 +39,7 @@ export function PricingPreview() {
                 </div>
 
                 <div className="mt-8 space-y-3.5">
-                  {included.map((item) => (
+                  {plan.features.map((item) => (
                     <div key={item} className="flex items-center gap-3 text-sm text-white">
                       <span className="flex h-5 w-5 items-center justify-center rounded-full bg-secondary/20">
                         <Check className="h-3 w-3 text-secondary" strokeWidth={3} />

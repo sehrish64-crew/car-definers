@@ -1,20 +1,10 @@
 'use client';
 
 import { useState } from 'react';
-import { Check, ChevronRight, Star, ShieldCheck, Zap, FileText, Mail, MapPin, Headphones } from 'lucide-react';
+import { Check, ChevronRight } from 'lucide-react';
 import { CheckoutModal } from '@/components/site/checkout-modal';
 import { BreadcrumbJsonLd } from '@/components/site/json-ld';
 import { siteConfig } from '@/lib/site-config';
-
-const included = [
-  { icon: Zap, text: 'Instant Processing' },
-  { icon: FileText, text: 'Digital PDF' },
-  { icon: ShieldCheck, text: 'VIN & Plate Lookup' },
-  { icon: Check, text: 'Secure Checkout' },
-  { icon: Mail, text: 'Email Delivery' },
-  { icon: MapPin, text: 'UK Vehicle Data' },
-  { icon: Headphones, text: 'Fast Support' },
-];
 
 export function PricingContent() {
   const [selectedPlan, setSelectedPlan] = useState<typeof siteConfig.plans[number]>(siteConfig.plans[0]);
@@ -75,12 +65,12 @@ export function PricingContent() {
                   </div>
 
                   <ul className="mt-8 space-y-3">
-                    {included.map((item) => (
-                      <li key={item.text} className="flex items-center gap-3 text-xs sm:text-sm text-white">
+                    {plan.features.map((item) => (
+                      <li key={item} className="flex items-center gap-3 text-xs sm:text-sm text-white">
                         <span className="flex h-5 w-5 items-center justify-center rounded-full bg-secondary/20">
-                          <item.icon className="h-3 w-3 text-secondary" strokeWidth={2.5} />
+                          <Check className="h-3 w-3 text-secondary" strokeWidth={2.5} />
                         </span>
-                        {item.text}
+                        {item}
                       </li>
                     ))}
                   </ul>
