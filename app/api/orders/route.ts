@@ -42,8 +42,13 @@ export async function POST(request: Request) {
         ip,
       ]);
     } catch (e) {
-      console.error('Failed to save order to DB:', e);
-      return NextResponse.json({ error: 'Failed to save order' }, { status: 500 });
+      const errorMsg = e instanceof Error ? e.message : String(e);
+      console.error('Failed to save order to DB:', errorMsg);
+      console.error('Full error:', e);
+      return NextResponse.json({ 
+        error: 'Failed to save order',
+        details: process.env.NODE_ENV === 'development' ? errorMsg : undefined
+      }, { status: 500 });
     }
 
     // Send notification email, but do not fail the whole request if email delivery fails.
