@@ -4,3 +4,14 @@ publish = ".next"
 
 [[plugins]]
 package = "@netlify/plugin-nextjs"
+
+# Production environment variables should be set in the Netlify UI (Site settings → Build & deploy → Environment).
+# Avoid committing secrets into the repository. If you must use `netlify.toml`, add them under the production context,
+# but keep in mind the file will be in the repo:
+#
+# [context.production.environment]
+#   DATABASE_URL = "mysql://prod_user:ProdP%40ssw0rd@prod-host.example.com:3306/prod_db"
+#   SMTP_HOST = "smtp.example.com"
+#   SMTP_PORT = "465"
+#   SMTP_USER = "example@example.com"
+#   SMTP_PASS = "supersecret"

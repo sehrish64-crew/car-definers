@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { randomUUID } from 'crypto';
 import { query } from '@/lib/db';
 
 export const runtime = 'nodejs';
@@ -17,9 +18,10 @@ export async function POST(request: Request) {
 
     // Save to contacts table (MySQL)
     try {
+      const contactId = randomUUID();
       const ip = request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || null;
-      const sql = 'INSERT INTO contacts (name, email, subject, message, ip) VALUES (?, ?, ?, ?, ?)';
-      await query(sql, [name, email, subject, message, ip]);
+      const sql = 'INSERT INTO contacts (id, name, email, subject, message, ip) VALUES (?, ?, ?, ?, ?, ?)';
+      await query(sql, [contactId, name, email, subject, message, ip]);
     } catch (e) {
       console.error('Failed to save contact to DB:', e);
     }

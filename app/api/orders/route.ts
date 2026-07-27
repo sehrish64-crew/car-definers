@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { randomUUID } from 'crypto';
 import { query } from '@/lib/db';
 
 export const runtime = 'nodejs';
@@ -27,8 +28,10 @@ export async function POST(request: Request) {
 
     // Save order to MySQL
     try {
-      const sql = 'INSERT INTO orders (customer_name, email, phone, city, vin_plate, plan_name, plan_price, ip) VALUES (?, ?, ?, ?, ?, ?, ?, ?)';
+      const orderId = randomUUID();
+      const sql = 'INSERT INTO orders (id, customer_name, email, phone, city, vin_plate, plan_name, plan_price, ip) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)';
       await query(sql, [
+        orderId,
         data.customerName,
         data.email,
         data.phone,
