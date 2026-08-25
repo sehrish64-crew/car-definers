@@ -4,6 +4,8 @@
 
 @layer base {
   :root {
+    --font-sans: "Trebuchet MS", "Segoe UI", sans-serif;
+    --font-display: Georgia, "Times New Roman", serif;
     --background: 213 47% 7%;
     --foreground: 0 0% 100%;
     --card: 215 45% 10%;

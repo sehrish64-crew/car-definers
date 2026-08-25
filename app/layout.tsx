@@ -1,24 +1,9 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Montserrat, Plus_Jakarta_Sans } from 'next/font/google';
 import { Header } from '@/components/site/header';
 import { Footer } from '@/components/site/footer';
 import { siteConfig } from '@/lib/site-config';
 import { OrganizationJsonLd } from '@/components/site/json-ld';
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-sans',
-  display: 'swap',
-});
-
-const montserrat = Montserrat({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-display',
-  display: 'swap',
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -78,7 +63,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en-GB" className={`${plusJakartaSans.variable} ${montserrat.variable}`}>
+    <html lang="en-GB">
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
         <OrganizationJsonLd />
         <div className="relative flex min-h-screen flex-col">
